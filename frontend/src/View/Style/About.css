@@ -1,0 +1,1094 @@
+/* ============================================ */
+/* ABOUT PAGE STYLES - PROFESSIONAL LIGHT THEME */
+/* TIMES NEW ROMAN FONT FAMILY */
+/* ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.about-container,
+.about-container * {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+.about-container {
+  background: #F8F9FA;
+  color: #1A1A1A;
+  overflow-x: hidden;
+}
+
+/* ============================================ */
+/* HERO SECTION */
+/* ============================================ */
+
+.about-hero {
+  position: relative;
+  padding: 120px 0 80px;
+  background: linear-gradient(135deg, #0a120e 0%, #0d1b15 100%);
+  text-align: center;
+}
+
+.about-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-badge {
+  display: inline-block;
+  background: rgba(191, 255, 0, 0.15);
+  border: 1px solid rgba(191, 255, 0, 0.3);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #91ff00ad !important;
+  margin-bottom: 24px;
+}
+
+.about-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.about-title .highlight {
+  color: #91ff00ad !important;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.about-founded {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  color: #91ff00ad !important;
+}
+
+.founded-icon {
+  font-size: 1rem;
+}
+
+/* ============================================ */
+/* SECTION HEADERS */
+/* ============================================ */
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-badge {
+  display: inline-block;
+  background: rgba(139, 191, 0, 0.1);
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #8bbf00;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 12px;
+}
+
+.section-title .highlight {
+  color: #8bbf00;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================ */
+/* VISION & MISSION SECTION */
+/* ============================================ */
+
+.vision-mission-section {
+  padding: 80px 0;
+  background: #FFFFFF;
+}
+
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.vision-card,
+.mission-card {
+  background: #F8F9FA;
+  border: 1px solid #EEEEEE;
+  border-radius: 20px;
+  padding: 40px;
+  transition: all 0.3s ease;
+}
+
+.vision-card:hover,
+.mission-card:hover {
+  transform: translateY(-5px);
+  border-color: #BFFF00;
+  box-shadow: 0 15px 35px rgba(139, 191, 0, 0.08);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  color: #8bbf00;
+  margin-bottom: 20px;
+}
+
+.vision-card h2,
+.mission-card h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1A1A1A;
+}
+
+.vision-card p,
+.mission-card p {
+  font-size: 0.95rem;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.mission-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.mission-list li {
+  font-size: 0.85rem;
+  color: #555555;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mission-list li svg {
+  color: #8bbf00;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+/* ============================================ */
+/* STATS SECTION */
+/* ============================================ */
+
+.stats-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* Wavy Scalloped Stamp Edge Design */
+.stat-card {
+   background: #FFFFFF !important; /* Converts container sheets into clean cards */
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  border-radius: 0px !important; /* Real stamps have crisp sharp points */
+  padding: 32px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  border: none !important;
+  
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: center !important;
+  box-shadow: 
+    0px -6px 0px -2px #F1F5F2, 0px 6px 0px -2px #F1F5F2,
+    -6px 0px 0px -2px #F1F5F2, 6px 0px 0px -2px #F1F5F2 !important;
+  
+  /* Applies a soft drop shadow around the freshly cut stamp silhouette */
+  filter: drop-shadow(0px 8px 16px rgba(0, 0, 0, 0.06)) !important;
+  transition: transform 0.3s ease !important;
+}
+
+.stat-card::before {
+  content: "" !important;
+  position: absolute !important;
+  top: -6px !important;
+  left: -6px !important;
+  right: -6px !important;
+  bottom: -6px !important;
+  z-index: 4 !important;
+  pointer-events: none !important;
+  
+  /* Creates the outer solid border line */
+  border: 2px solid #F1F5F2 !important;
+  border-radius: 0px !important; /* Sharp points for authentic stamp look */
+}
+
+/* Inner Dashed Frame Line */
+.stat-card::after {
+ content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 5 !important;
+  pointer-events: none !important;
+  
+  /* Carves circles using the exact background color to create the stamp teeth pattern */
+  background-image: 
+    radial-gradient(circle at 50% -4px, #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at 50% calc(100% + 4px), #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at -4px 50%, #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at calc(100% + 4px) 50%, #F1F5F2 8px, transparent 9px) !important;
+  
+  background-size: 24px 100%, 24px 100%, 100% 24px, 100% 24px !important;
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y !important;
+}
+
+/* Hover Interactions */
+.stat-card:hover {
+  transform: translateY(-6px);
+  filter: drop-shadow(0px 12px 26px rgba(139, 191, 0, 0.14));
+}
+
+.stat-card:hover::after {
+  border-color: #8bbf00;
+}
+
+/* Inside Card Element Alignments */
+.stat-icon {
+  font-size: 2.2rem;
+  color: #8bbf00;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.stat-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #8bbf00;
+  margin-bottom: 12px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.stat-desc {
+  font-size: 0.9rem;
+  color: #555555;
+  line-height: 1.5;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Responsive Structural Breakpoints */
+@media (max-width: 991px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================ */
+/* JOURNEY / HISTORY SECTION - CUSTOMIZED COLOR */
+/* ============================================ */
+
+.journey-section {
+  padding: 80px 0;
+  background: #FFFFFF;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 45px;
+}
+
+/* Vertical Timeline Line */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #91ff00ad 0%, #8bbf00 100%) !important;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+/* Timeline Left Dot Indicator */
+.timeline-dot {
+  position: absolute;
+  left: -45px;
+  top: 25px;
+  width: 14px;
+  height: 14px;
+  background: #91ff00ad !important;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 2px #8bbf00;
+  z-index: 3;
+}
+
+/* Base Timeline Card */
+.timeline-content {
+  border-radius: 20px;
+  padding: 30px 25px;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  
+  background-color: var(--card-bg, #FFFFFF);
+  color: var(--card-text, #1A1A1A);
+}
+
+/* -------------------------------------------- */
+/* ALTERNATING THEME COLORS WITH NEW LIME TINT  */
+/* -------------------------------------------- */
+
+/* Card 1 & 5: Deep Charcoal Black Theme */
+.timeline-item:nth-child(4n+1) .timeline-content {
+  --card-bg: #1A1A1A;
+  --card-text: #FFFFFF;
+  --badge-bg: rgba(255, 255, 255, 0.15);
+  --badge-text: #91ff00ad !important;
+  --desc-text: #A0A0A0;
+}
+
+/* Card 2 & 6: Vibrant Lime Green Theme (Using your direct choice) */
+.timeline-item:nth-child(4n+2) .timeline-content {
+  --card-bg: #91ff00ad !important;
+  --card-text: #1A1A1A;
+  --badge-bg: rgba(0, 0, 0, 0.08);
+  --badge-text: #1A1A1A;
+  --desc-text: #333333;
+}
+
+/* Card 3 & 7: Dark Slate Theme */
+.timeline-item:nth-child(4n+3) .timeline-content {
+  --card-bg: #262626;
+  --card-text: #FFFFFF;
+  --badge-bg: rgba(145, 255, 0, 0.2);
+  --badge-text: #91ff00ad !important;
+  --desc-text: #A0A0A0;
+}
+
+/* Card 4 & 8: Crisp White Theme */
+.timeline-item:nth-child(4n+4) .timeline-content {
+  --card-bg: #FFFFFF;
+  --card-text: #1A1A1A;
+  --badge-bg: rgba(145, 255, 0, 0.15);
+  --badge-text: #8bbf00;
+  --desc-text: #666666;
+  border: 1px solid #EAEAEA;
+}
+
+/* Hover Micro-interaction */
+.timeline-content:hover {
+  transform: translateX(6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Typography map updates */
+.timeline-year {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.timeline-content h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--card-text);
+  margin-bottom: 8px;
+}
+
+.timeline-content p {
+  font-size: 0.88rem;
+  color: var(--desc-text);
+  line-height: 1.5;
+}
+
+/* -------------------------------------------- */
+/* ALTERNATING THEME COLORS FROM THE MODEL IMAGE */
+/* -------------------------------------------- */
+
+/* Card 1 & 5: Deep Charcoal Black Theme */
+.timeline-item:nth-child(4n+1) .timeline-content {
+  --card-bg: #1A1A1A;
+  --card-text: #FFFFFF;
+  --badge-bg: rgba(255, 255, 255, 0.15);
+  --badge-text: #BFFF00;
+  --desc-text: #A0A0A0;
+}
+
+/* Card 2 & 6: Vibrant Lime Green Theme */
+.timeline-item:nth-child(4n+2) .timeline-content {
+  --card-bg: #BFFF00;
+  --card-text: #1A1A1A;
+  --badge-bg: rgba(0, 0, 0, 0.08);
+  --badge-text: #1A1A1A;
+  --desc-text: #333333;
+}
+
+/* Card 3 & 7: Dark Slate Theme */
+.timeline-item:nth-child(4n+3) .timeline-content {
+  --card-bg: #262626;
+  --card-text: #FFFFFF;
+  --badge-bg: rgba(191, 255, 0, 0.2);
+  --badge-text: #BFFF00;
+  --desc-text: #A0A0A0;
+}
+
+/* Card 4 & 8: Crisp White Theme */
+.timeline-item:nth-child(4n+4) .timeline-content {
+  --card-bg: #FFFFFF;
+  --card-text: #1A1A1A;
+  --badge-bg: rgba(139, 191, 0, 0.12);
+  --badge-text: #8bbf00;
+  --desc-text: #666666;
+  /* Soft border for the white card so it stands out against background */
+  border: 1px solid #EAEAEA; 
+}
+
+/* Hover Micro-interaction */
+.timeline-content:hover {
+  transform: translateX(6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Typography elements map beautifully to colors */
+.timeline-year {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.timeline-content h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--card-text);
+  margin-bottom: 8px;
+}
+
+.timeline-content p {
+  font-size: 0.88rem;
+  color: var(--desc-text);
+  line-height: 1.5;
+}
+
+/* ============================================ */
+/* FOCUS AREAS SECTION */
+/* ============================================ */
+
+.focus-areas-section {
+  padding: 100px 0;
+  background: #1A1A1A !important; 
+  overflow: hidden;
+  position: relative;
+}
+
+/* Section Header Styles */
+.focus-areas-section .section-title {
+  color: #FFFFFF !important;
+}
+.focus-areas-section .section-subtitle {
+  color: #A0A0A0 !important;
+}
+.focus-areas-section .section-title .highlight {
+  color: #91ff00ad !important;
+}
+
+/* Horizontal Process Flow Outer Shell */
+.focus-timeline-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 60px auto 0 auto;
+  padding: 40px 15px;
+}
+
+/* Multi-row Flexible Alignment Grid Framework */
+.focus-process-wrapper {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  gap: 85px 30px; /* Enhanced baseline vertical gap to protect micro-shapes */
+  padding: 20px 0;
+}
+
+/* Base Structural Grid Nodes for 6 Cards */
+.focus-process-node {
+  display: flex;
+  align-items: center;
+  flex: 0 0 calc(33.333% - 30px); /* 3 Columns on desktop screen views */
+  min-width: 300px; 
+  position: relative;
+}
+
+/* -------------------------------------------------------- */
+/* DIRECTION SYNCHRONIZATION: ARROW AND ICON POSITIONING    */
+/* -------------------------------------------------------- */
+
+/* CARD 1, 3, 5 (ODD): Content on TOP -> Arrow points DOWN -> Icon at BOTTOM */
+.focus-process-node:nth-child(odd) {
+  flex-direction: column;
+}
+.focus-process-node:nth-child(odd) .focus-floating-card {
+  margin-bottom: 45px; /* Perfect spacing gap for the bottom arrow and icon combo */
+  margin-top: 0 !important;
+}
+
+/* CARD 2, 4, 6 (EVEN): Icon at TOP -> Arrow points UP -> Content on BOTTOM */
+.focus-process-node:nth-child(even) {
+  flex-direction: column-reverse;
+}
+.focus-process-node:nth-child(even) .focus-floating-card {
+  margin-top: 45px; /* Perfect spacing gap for the top arrow and icon combo */
+  margin-bottom: 0 !important;
+}
+
+/* -------------------------------------------------------- */
+
+/* Interactive Central Timeline Circle Ring Connectors */
+.focus-interactive-circle {
+  width: 54px;
+  height: 54px;
+  background: #262626;
+  border: 3px solid #91ff00ad; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 5;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), background 0.3s;
+  cursor: pointer;
+  color: #91ff00ad; 
+}
+
+.node-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.3s, transform 0.3s;
+}
+
+/* Radar Pulse Ring Background Elements */
+.node-pulse-ring {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid #91ff00ad;
+  top: 0;
+  left: 0;
+  animation: nodePulse 2s infinite ease-out;
+  pointer-events: none;
+}
+
+/* Dynamic Floating Text Box Cards Base styling */
+.focus-floating-card {
+  padding: 32px 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 100%;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.25);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+  
+  background-color: var(--card-bg, #222222);
+  border: 1px solid var(--card-border, #333333);
+}
+
+/* -------------------------------------------------------- */
+/* THEME PALETTES ASSIGNMENT (Screengrab Precise Codes)     */
+/* -------------------------------------------------------- */
+
+/* Card 1 & Card 5: Deep Charcoal Theme */
+.focus-process-node:nth-child(4n+1) .focus-floating-card {
+  --card-bg: #1A1A1A;
+  --card-border: #333333;
+  --title-color: #FFFFFF;
+  --body-color: #A0A0A0;
+}
+
+/* Card 2 & Card 6: Vibrant Lime Green Theme */
+.focus-process-node:nth-child(4n+2) .focus-floating-card {
+  --card-bg: #91ff00ad;
+  --card-border: transparent;
+  --title-color: #1A1A1A;
+  --body-color: #262626;
+}
+
+/* Card 3: Dark Slate Theme */
+.focus-process-node:nth-child(4n+3) .focus-floating-card {
+  --card-bg: #262626;
+  --card-border: #444444;
+  --title-color: #FFFFFF;
+  --body-color: #CCCCCC;
+}
+
+/* Card 4: Premium White Theme */
+.focus-process-node:nth-child(4n+4) .focus-floating-card {
+  --card-bg: #FFFFFF;
+  --card-border: transparent;
+  --title-color: #1A1A1A;
+  --body-color: #555555;
+}
+
+/* -------------------------------------------------------- */
+/* GEOMETRIC MICRO-SHAPE ARROWS ALIGNMENT FIXED LOGIC       */
+/* -------------------------------------------------------- */
+
+/* CARD 1, 3, 5: Arrow positioned at the BOTTOM, pointing DOWN to the bottom icon */
+.focus-process-node:nth-child(odd) .focus-floating-card::after {
+  content: '';
+  position: absolute;
+  bottom: -9px; /* Anchored perfectly onto the bottom border edge boundary */
+  top: auto !important;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 18px;
+  height: 18px;
+  background: var(--card-bg);
+  border-right: 1px solid var(--card-border);
+  border-bottom: 1px solid var(--card-border);
+  border-left: none !important;
+  border-top: none !important;
+  z-index: 3;
+}
+
+/* CARD 2, 4, 6: Arrow positioned at the TOP, pointing UP to the top icon */
+.focus-process-node:nth-child(even) .focus-floating-card::after {
+  content: '';
+  position: absolute;
+  top: -9px; /* Anchored perfectly onto the top border edge boundary */
+  bottom: auto !important;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 18px;
+  height: 18px;
+  background: var(--card-bg);
+  border-left: 1px solid var(--card-border);
+  border-top: 1px solid var(--card-border);
+  border-right: none !important;
+  border-bottom: none !important;
+  z-index: 3;
+}
+
+/* Mask borders perfectly for solid background cards (Lime & White templates) */
+.focus-process-node:nth-child(4n+2) .focus-floating-card::after,
+.focus-process-node:nth-child(4n+4) .focus-floating-card::after {
+  border-color: transparent !important;
+}
+
+/* -------------------------------------------------------- */
+
+/* Typography specifications */
+.focus-floating-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--title-color);
+  margin-bottom: 12px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.focus-floating-card p {
+  font-size: 0.88rem;
+  color: var(--body-color);
+  line-height: 1.6;
+}
+
+/* Interactive States Hover Logic Animations */
+.focus-process-node:hover .focus-interactive-circle {
+  transform: scale(1.15);
+  background: #91ff00ad;
+  color: #1A1A1A; 
+}
+
+.focus-process-node:hover .node-icon-container {
+  transform: rotate(10deg);
+}
+
+.focus-process-node:hover .focus-floating-card {
+  transform: translateY(calc(var(--dir-sign, 1) * -6px));
+  box-shadow: 0 15px 35px rgba(145, 255, 0, 0.12);
+}
+
+/* Direction variables setting custom translation patterns on hover overlays */
+.focus-process-node:nth-child(odd) { --dir-sign: 1; }
+.focus-process-node:nth-child(even) { --dir-sign: -1; }
+
+@keyframes nodePulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Responsive Viewports Breakpoints Configuration */
+@media (max-width: 1024px) {
+  .focus-process-node {
+    flex: 0 0 calc(50% - 30px); /* 2 Column fallback on intermediate tablets layout width */
+  }
+}
+
+@media (max-width: 768px) {
+  .focus-process-wrapper {
+    flex-direction: column;
+    gap: 60px;
+  }
+  
+  .focus-process-node {
+    width: 100%;
+    max-width: 450px;
+    flex: 0 0 100%;
+  }
+  
+  /* Mobile transformation layout: keeps structure uniform for small mobile screens view */
+  .focus-process-node:nth-child(n) {
+    flex-direction: column-reverse;
+  }
+  
+  .focus-floating-card {
+    margin-top: 25px !important;
+    margin-bottom: 0 !important;
+  }
+  
+  .focus-floating-card::after {
+    top: -9px !important;
+    bottom: auto !important;
+    border-left: 1px solid var(--card-border) !important;
+    border-top: 1px solid var(--card-border) !important;
+    border-right: none !important;
+    border-bottom: none !important;
+  }
+}
+/* ============================================ */
+/* LOCATION SECTION */
+/* ============================================ */
+
+.location-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+}
+
+.location-card {
+  background: #FFFFFF !important; /* Converts container sheets into clean cards */
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  border-radius: 0px !important; /* Real stamps have crisp sharp points */
+  padding: 32px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  border: none !important;
+  
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: center !important;
+  box-shadow: 
+    0px -6px 0px -2px #F1F5F2, 0px 6px 0px -2px #F1F5F2,
+    -6px 0px 0px -2px #F1F5F2, 6px 0px 0px -2px #F1F5F2 !important;
+  
+  /* Applies a soft drop shadow around the freshly cut stamp silhouette */
+  filter: drop-shadow(0px 8px 16px rgba(0, 0, 0, 0.06)) !important;
+  transition: transform 0.3s ease !important;
+}
+.location-card::after {
+  content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    z-index: 5 !important;
+    
+    /* Carves circles using the exact background color to create the stamp teeth pattern */
+    background-image: 
+      radial-gradient(circle at 50% -4px, #F1F5F2 8px, transparent 9px),
+      radial-gradient(circle at 50% calc(100% + 4px), #F1F5F2 8px, transparent 9px),
+      radial-gradient(circle at -4px 50%, #F1F5F2 8px, transparent 9px),
+      radial-gradient(circle at calc(100% + 4px) 50%, #F1F5F2 8px, transparent 9px) !important;
+    
+    background-size: 24px 100%, 24px 100%, 100% 24px, 100% 24px !important;
+    background-repeat: repeat-x, repeat-x, repeat-y, repeat-y !important;
+}
+
+.location-icon {
+  font-size: 2.5rem;
+  color: #91ff00ad;
+  margin-bottom: 20px;
+}
+
+.location-card h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin-bottom: 16px;
+}
+
+.location-card h2 .highlight {
+  color: #91ff00ad !important;
+}
+
+.location-card p {
+  font-size: 0.95rem;
+  color: black;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+.location-features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: black;
+  background: #F8F9FA;
+  padding: 8px 18px;
+  border-radius: 50px;
+  border: 1px solid #EEEEEE;
+}
+
+.feature svg {
+  color: #91ff00ad;
+}
+/* ============================================ */
+/* SCROLL INDICATOR */
+/* ============================================ */
+
+.scroll-indicator {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  cursor: pointer;
+  z-index: 1000;
+  background: rgba(13, 27, 21, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(191, 255, 0, 0.3);
+  border-radius: 30px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.scroll-indicator:hover {
+  transform: translateY(-2px);
+  background: rgba(191, 255, 0, 0.1);
+}
+
+.hidden-scroller {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+}
+
+.mouse {
+  width: 24px;
+  height: 38px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  position: relative;
+  margin: 0 auto 8px;
+}
+
+.wheel {
+  width: 3px;
+  height: 8px;
+  background: #91ff00ad;
+  border-radius: 2px;
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scrollWheel 1.5s infinite;
+}
+
+@keyframes scrollWheel {
+  0% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(15px); }
+}
+
+.arrows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.arrows span {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid rgba(255, 255, 255, 0.5);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+  transform: rotate(45deg);
+  animation: arrowBounce 1.5s infinite;
+}
+
+.arrows span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+@keyframes arrowBounce {
+  0% { opacity: 0; transform: rotate(45deg) translate(-2px, -2px); }
+  50% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(45deg) translate(2px, 2px); }
+}
+/* ============================================ */
+/* RESPONSIVE DESIGN */
+/* ============================================ */
+
+@media (max-width: 991px) {
+  .about-title {
+    font-size: 2.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .vision-mission-grid,
+  .stats-grid,
+  .focus-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 100px 0 60px;
+  }
+  
+  .about-title {
+    font-size: 2rem;
+  }
+  
+  .about-description {
+    font-size: 0.95rem;
+  }
+  
+  .vision-mission-section,
+  .journey-section,
+  .focus-areas-section,
+  .location-section,
+  .cta-section {
+    padding: 50px 0;
+  }
+  
+  .vision-mission-grid,
+  .stats-grid,
+  .focus-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .location-card {
+    padding: 30px;
+  }
+  
+  .location-card h2 {
+    font-size: 1.4rem;
+  }
+  
+  .location-features {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .timeline {
+    padding-left: 20px;
+  }
+  
+  .timeline::before {
+    left: 8px;
+  }
+  
+  .timeline-dot {
+    left: -22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-title {
+    font-size: 1.6rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .vision-card,
+  .mission-card,
+  .focus-card,
+  .stat-card {
+    padding: 24px;
+  }
+  
+  .cta-card h2 {
+    font-size: 1.4rem;
+  }
+  
+  .cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,1328 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container,
+.home-container * {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+.home-container {
+  background: #0a120e;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(10, 15, 13, 0.85) 0%, rgba(13, 27, 21, 0.9) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(191, 255, 0, 0.15);
+  border: 1px solid rgba(191, 255, 0, 0.3);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #91ff00ad;
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.hero-highlight {
+  color: #91ff00ad;
+  position: relative;
+  display: inline-block;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 550px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary-lime {
+  background: #91ff00ad;
+  color: #0a120e;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-lime:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(191, 255, 0, 0.3);
+  background: #a8e600;
+}
+
+.btn-outline-light {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #91ff00ad;
+}
+
+/* Hero Card */
+.hero-card {
+  background: rgba(18, 25, 22, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(191, 255, 0, 0.2);
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.hero-card-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #91ff00ad;
+  letter-spacing: 0.05em;
+}
+
+.hero-card-header {
+  margin-bottom: 20px;
+}
+
+.hero-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.code-line {
+  font-family: monospace !important;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  color: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.code-line.success {
+  color: #91ff00ad;
+}
+
+.code-line.accent {
+  color: #91ff00ad;
+}
+
+/* ============================================ */
+/* SECTION HEADERS - CLEAN TYPE PRESETS */
+/* ============================================ */
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-badge {
+  display: inline-block;
+  background: rgba(191, 255, 0, 0.08); 
+  color: #91ff00ad; 
+  padding: 6px 18px;
+  border: 1px solid rgba(191, 255, 0, 0.25);
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.text-lime {
+  color: #91ff00ad;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: black;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================ */
+/* WHY CHOOSE US SECTION - UNTOUCHED */
+/* ============================================ */
+
+.why-choose-us-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+  font-family: "Times New Roman", Times, serif; 
+  position: relative;
+  overflow: hidden;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 30px 15px;
+  /* max-width: 1300px;
+  margin: 0 auto; */
+  perspective: 1000px; 
+}
+
+/* SMALLER CARDS - Reduced size */
+.why-card {
+  border-radius: 20px; 
+  padding: 32px 24px !important;
+  min-height: 280px !important; /* Reduced height */
+  /* max-width: 100%; */
+  display: flex;
+  flex-direction: column;
+  justify-content:  flex-start; /* Align content to the top */
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.why-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center items */
+  justify-content: center;
+  width: 100%;
+}
+
+.why-card-image {
+  display: none; 
+}
+
+/* SMALLER ICON - Center */
+.why-icon {
+  font-size: 1.8rem !important; /* Reduced icon size */
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SMALLER TITLE - Center */
+.why-card-content h3 {
+  font-size: 1.15rem !important; /* Reduced from 1.4rem */
+  font-weight: 700;
+  margin: 0 0 14px 0 !important;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* SMALLER DESCRIPTION - Center */
+.why-card-content p {
+  font-size: 0.85rem !important; /* Reduced from 0.92rem */
+  line-height: 1.4;
+  margin: 0;
+  text-align: center;
+  max-width: 90%;
+}
+
+/* Card Color Variants */
+.why-grid .why-card:nth-child(4n+1) {
+  background-color: #1A1A1A;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transform: rotate(-6deg) translateY(10px);
+}
+.why-grid .why-card:nth-child(4n+1) h3 { 
+  color: #FFFFFF !important; 
+}
+.why-grid .why-card:nth-child(4n+1) p { 
+  color: #E5E5E5 !important; 
+  opacity: 0.85;
+}
+.why-grid .why-card:nth-child(4n+1) .why-icon { 
+  color: #91ff00ad !important; 
+}
+
+.why-grid .why-card:nth-child(4n+2) {
+  background-color: #91ff00ad;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  transform: rotate(4deg) translateY(-8px);
+}
+.why-grid .why-card:nth-child(4n+2) h3 { 
+  color: #000000 !important; 
+}
+.why-grid .why-card:nth-child(4n+2) p { 
+  color: #1A1A1A !important; 
+  opacity: 0.9;
+}
+.why-grid .why-card:nth-child(4n+2) .why-icon { 
+  color: #000000 !important; 
+}
+
+.why-grid .why-card:nth-child(4n+3) {
+  background-color: #262626;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transform: rotate(-3deg) translateY(5px);
+}
+.why-grid .why-card:nth-child(4n+3) h3 { 
+  color: #FFFFFF !important; 
+}
+.why-grid .why-card:nth-child(4n+3) p { 
+  color: #E5E5E5 !important; 
+  opacity: 0.85;
+}
+.why-grid .why-card:nth-child(4n+3) .why-icon { 
+  color: #91ff00ad !important; 
+}
+
+.why-grid .why-card:nth-child(4n) {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transform: rotate(5deg) translateY(12px);
+}
+.why-grid .why-card:nth-child(4n) h3 { 
+  color: #1A1A1A !important; 
+}
+.why-grid .why-card:nth-child(4n) p { 
+  color: #555555 !important; 
+  opacity: 1;
+}
+.why-grid .why-card:nth-child(4n) .why-icon { 
+  color: #91ff00ad !important; 
+}
+
+/* Hover effect */
+.why-card:hover {
+  transform: scale(1.06) rotate(0deg) translateY(-10px) !important; 
+  z-index: 10; 
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Section Header */
+.why-choose-us-section .section-badge {
+  background: #1A1A1A;
+  color: #91ff00ad;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+
+.why-choose-us-section .section-title {
+  color: #1A1A1A;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+.why-choose-us-section .section-subtitle {
+  color: #555555;
+  font-size: 0.9rem;
+}
+
+.why-choose-us-section .text-lime {
+  color: #89bf00; 
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+
+@media (max-width: 1100px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  
+  .why-card {
+    min-height: auto !important;
+    padding: 22px 16px !important;
+  }
+}
+
+/* ==========================================================================
+   ─── SERVICES SHOWCASE SECTION (Premium Dark Studio Theme - FIXED) ───
+   ========================================================================== */
+
+.services-showcase-section {
+  padding: 100px 0;
+  background-color: #1a241f; /* Original deep studio background from picture context */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Applied Requested Style for OUR SERVICES Section Badge Header */
+.services-showcase-section .section-badge {
+  display: inline-block !important;
+  background-color: #1A1A1A !important; /* Solid dark wrapper */
+  color: #91ff00ad !important;            /* Pure Lime Foreground */
+  padding: 6px 18px !important;
+  border: 1px solid #91ff00ad !important;  /* Sharp contrast border line */
+  border-radius: 6px !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  margin-bottom: 16px !important;
+  text-transform: uppercase;
+}
+
+.services-showcase-section .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff !important;
+}
+
+/* Fixed Subtitle Visibility to clear crisp bright colors */
+.services-showcase-section .section-subtitle {
+  font-size: 1.05rem !important;
+  color: #f9f9f8 !important; /* Forces layout tracking to pure lime or white text */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* FORCES GRID TO ALIGN 4 CARDS SIDE-BY-SIDE IN ONE EXACT LINE */
+.services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important; /* Sets 4 structural columns in row line */
+  gap: 24px !important;
+  padding: 40px 10px !important;
+  width: 100% !important;
+    align-items: stretch !important; /* Makes all cards stretch to same height */
+
+}
+
+/* Unified Shared Structural Rules for Cards */
+.service-card {
+  border-radius: 24px !important; 
+  padding: 40px 32px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease !important;
+  position: relative !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+    height: 100% !important; /* Forces all cards to same height */
+
+}
+
+/* Dynamic Overwrites mimicking the exact Why Choose Us Theme Colors onto Services Grid */
+
+/* CARD 1: Dark Variant */
+.services-grid .service-card:nth-child(4n+1) {
+  background-color: #1A1A1A !important;
+  border: 1px solid rgba(255, 255, 255, 0.04) !important;
+}
+.services-grid .service-card:nth-child(4n+1) h3 { color: #FFFFFF !important; }
+.services-grid .service-card:nth-child(4n+1) p { color: #E5E5E5 !important; opacity: 0.85 !important; }
+.services-grid .service-card:nth-child(4n+1) .service-icon { color: #91ff00ad !important; background: transparent !important; }
+.services-grid .service-card:nth-child(4n+1) .service-link { color: #91ff00ad !important; }
+
+/* CARD 2: Vibrant Lime Variant */
+.services-grid .service-card:nth-child(4n+2) {
+  background-color: #91ff00ad !important;
+  border: 1px solid rgba(0, 0, 0, 0.02) !important;
+}
+.services-grid .service-card:nth-child(4n+2) h3 { color: #000000 !important; }
+.services-grid .service-card:nth-child(4n+2) p { color: #1A1A1A !important; opacity: 0.9 !important; }
+.services-grid .service-card:nth-child(4n+2) .service-icon { color: #000000 !important; background: transparent !important; }
+.services-grid .service-card:nth-child(4n+2) .service-link { color: #000000 !important; }
+
+/* CARD 3: Charcoal/Slate Variant */
+.services-grid .service-card:nth-child(4n+3) {
+  background-color: #262626 !important;
+  border: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+.services-grid .service-card:nth-child(4n+3) h3 { color: #FFFFFF !important; }
+.services-grid .service-card:nth-child(4n+3) p { color: #E5E5E5 !important; opacity: 0.85 !important; }
+.services-grid .service-card:nth-child(4n+3) .service-icon { color: #91ff00ad !important; background: transparent !important; }
+.services-grid .service-card:nth-child(4n+3) .service-link { color: #91ff00ad !important; }
+
+/* CARD 4: Pristine White Variant */
+.services-grid .service-card:nth-child(4n) {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+.services-grid .service-card:nth-child(4n) h3 { color: #1A1A1A !important; }
+.services-grid .service-card:nth-child(4n) p { color: #555555 !important; opacity: 1 !important; }
+.services-grid .service-card:nth-child(4n) .service-icon { color: #91ff00ad !important; background: transparent !important; }
+.services-grid .service-card:nth-child(4n) .service-link { color: #1A1A1A !important; }
+
+/* Interactive Scale Transform matching active styles */
+.service-card:hover {
+  transform: scale(1.06) rotate(0deg) translateY(-10px) !important;
+  z-index: 10 !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3) !important;
+}
+
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card h3 {
+  font-size: 1.2rem !important; /* Reduced from default */
+  font-weight: 700 !important;
+  margin-bottom: 12px !important;
+}
+ .service-card p {
+  font-size: 0.82rem !important;
+  line-height: 1.5 !important;
+  margin-bottom: 20px !important;
+  flex-grow: 0 !important; /* Prevents uneven growth */
+}
+
+
+.service-link {
+  background: transparent;
+  border: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding: 0;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+.service-link:hover { gap: 12px; }
+
+/* ==========================================================================
+   ─── OUR PROCESS SECTION (Why Choose Us Theme Applied Perfectly) ───
+   ========================================================================== */
+
+.core-focus-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+}
+
+/* Section elements contrast management for dark nodes inside light canvas */
+.core-focus-section .section-badge {
+  background: #1A1A1A !important;
+  color: #91ff00ad !important;
+  padding: 6px 12px !important;
+  font-weight: 600 !important;
+  border-radius: 6px !important;
+  font-size: 0.75rem !important;
+}
+.core-focus-section .section-title {
+  color: #1A1A1A !important;
+  font-size: 2.2rem !important;
+  font-weight: 800 !important;
+}
+.core-focus-section .section-subtitle {
+  color: #000000 !important;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px !important;
+}
+
+.process-card {
+  background: #FFFFFF !important; /* Converts container sheets into clean cards */
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  border-radius: 0px !important; /* Real stamps have crisp sharp points */
+  padding: 32px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  border: none !important;
+  
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: center !important;
+  box-shadow: 
+    0px -6px 0px -2px #F1F5F2, 0px 6px 0px -2px #F1F5F2,
+    -6px 0px 0px -2px #F1F5F2, 6px 0px 0px -2px #F1F5F2 !important;
+  
+  /* Applies a soft drop shadow around the freshly cut stamp silhouette */
+  filter: drop-shadow(0px 8px 16px rgba(0, 0, 0, 0.06)) !important;
+  transition: transform 0.3s ease !important;
+}
+
+.process-card:hover {
+  transform: translateY(-4px);
+  border-color: #91ff00ad !important;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+.process-card::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 5 !important;
+  pointer-events: none !important;
+  
+  /* Carves circles using the exact background color to create the stamp teeth pattern */
+  background-image: 
+    radial-gradient(circle at 50% -4px, #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at 50% calc(100% + 4px), #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at -4px 50%, #F1F5F2 8px, transparent 9px),
+    radial-gradient(circle at calc(100% + 4px) 50%, #F1F5F2 8px, transparent 9px) !important;
+  
+  background-size: 24px 100%, 24px 100%, 100% 24px, 100% 24px !important;
+  background-repeat: repeat-x, repeat-x, repeat-y, repeat-y !important;
+}
+
+/* PARIS MODEL INSIDE BOX FRAME LINE */
+.process-card::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 18px !important;
+  left: 18px !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  border: 1px dashed rgba(0, 0, 0, 0.12) !important; /* Dotted accent outline */
+  pointer-events: none !important;
+  z-index: 2 !important;
+}
+
+/* Interactive Lift Response */
+.process-card:hover {
+  transform: translateY(-8px) !important;
+}
+
+.process-number {
+  position: absolute !important;
+  top: -20px !important; /* Positions it nicely on the top edge */
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+background: #1A1A1A !important;
+  color: #91ff00ad !important;
+width: 40px;
+  height: 40px;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-weight: 700;
+  font-size: 1rem;
+  z-index: 10 !important; /* Forces it to stay cleanly on top of the scalloped pattern without getting cut off */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05) !important;
+}
+
+.process-icon {
+  font-size: 2rem;
+  color: #89bf00 !important;
+  margin: 24px 0 16px;
+}
+
+.process-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1A1A1A !important;
+}
+
+.process-card p {
+  font-size: 0.9rem;
+  color: #555555 !important;
+  line-height: 1.5;
+}
+
+
+/* ==========================================================================
+   ─── PRODUCTS SHOWCASE SECTION (Ultra-Compact Mini Cards) ───
+   ========================================================================== */
+
+.products-showcase-section {
+  padding: 40px 0; /* Shrunk section space */
+  background-color: #1a241f; 
+  position: relative;
+  overflow: hidden;
+}
+
+/* Section headers style context presets */
+.products-showcase-section .section-badge {
+  display: inline-block !important;
+  background-color: #1A1A1A !important;
+  color: #91ff00ad !important;
+  padding: 4px 10px !important;
+  border: 1px solid #91ff00ad !important;
+  border-radius: 4px !important;
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  margin-bottom: 8px !important;
+  text-transform: uppercase;
+}
+
+.products-showcase-section .section-title {
+  font-size: 1.8rem; /* Compact title */
+  font-weight: 700;
+  color: #ffffff !important;
+}
+
+.products-showcase-section .section-subtitle {
+  font-size: 0.9rem !important;
+  color: #f9f9f8 !important;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+/* UNIFORM MINI GRID
+   Forces all cards to stay identical in scale, shrinking row heights completely
+*/
+.products-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important; /* 4 uniform side-by-side mini tracks */
+  gap: 16px !important;
+  padding: 20px 10px !important;
+  width: 100% !important;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Structural Mini Card Base */
+.product-card {
+  /* Completely removed any explicit grid spans so cards stay small */
+  grid-column: auto !important;
+  grid-row: auto !important;
+  
+  border-radius: 14px !important; /* Sharp, clean mini-corners */
+  padding: 20px 16px !important;  /* Ultra tight padding */
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  position: relative !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+/* ─── UNIFORM THEME STYLING (Preserving your color profiles) ─── */
+
+/* CARD 1: Dark Profile */
+.products-grid .product-card:nth-child(4n+1) {
+  background-color: #1A1A1A !important;
+  border: 1px solid rgba(255, 255, 255, 0.04) !important;
+}
+.products-grid .product-card:nth-child(4n+1) h3 { color: #FFFFFF !important; }
+.products-grid .product-card:nth-child(4n+1) p { color: #E5E5E5 !important; opacity: 0.85 !important; }
+.products-grid .product-card:nth-child(4n+1) .product-icon { color: #91ff00ad !important; }
+.products-grid .product-card:nth-child(4n+1) .product-features li { color: rgba(255, 255, 255, 0.65) !important; }
+.products-grid .product-card:nth-child(4n+1) .product-btn { border-color: rgba(191, 255, 0, 0.4); color: #91ff00ad; }
+
+/* CARD 2: Vibrant Lime Profile */
+.products-grid .product-card:nth-child(4n+2) {
+  background-color: #91ff00ad !important;
+  border: 1px solid rgba(0, 0, 0, 0.02) !important;
+}
+.products-grid .product-card:nth-child(4n+2) h3 { color: #000000 !important; }
+.products-grid .product-card:nth-child(4n+2) p { color: #1A1A1A !important; opacity: 0.9 !important; }
+.products-grid .product-card:nth-child(4n+2) .product-icon { color: #000000 !important; }
+.products-grid .product-card:nth-child(4n+2) .product-features li { color: #1A1A1A !important; font-weight: 500; }
+.products-grid .product-card:nth-child(4n+2) .product-features li svg { color: #000000 !important; }
+.products-grid .product-card:nth-child(4n+2) .product-btn { border-color: rgba(0, 0, 0, 0.2); color: #000000; }
+.products-grid .product-card:nth-child(4n+2) .product-btn:hover { background: #000000 !important; color: #91ff00ad !important; }
+
+/* CARD 3: Slate Charcoal Profile */
+.products-grid .product-card:nth-child(4n+3) {
+  background-color: #262626 !important;
+  border: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+.products-grid .product-card:nth-child(4n+3) h3 { color: #FFFFFF !important; }
+.products-grid .product-card:nth-child(4n+3) p { color: #E5E5E5 !important; opacity: 0.85 !important; }
+.products-grid .product-card:nth-child(4n+3) .product-icon { color: #91ff00ad !important; }
+.products-grid .product-card:nth-child(4n+3) .product-features li { color: rgba(255, 255, 255, 0.65) !important; }
+.products-grid .product-card:nth-child(4n+3) .product-btn { border-color: rgba(191, 255, 0, 0.4); color: #91ff00ad; }
+
+/* CARD 4: Pure White Profile */
+.products-grid .product-card:nth-child(4n) {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+.products-grid .product-card:nth-child(4n) h3 { color: #1A1A1A !important; }
+.products-grid .product-card:nth-child(4n) p { color: #555555 !important; opacity: 1 !important; }
+.products-grid .product-card:nth-child(4n) .product-icon { color: #91ff00ad !important; }
+.products-grid .product-card:nth-child(4n) .product-features li { color: #555555 !important; }
+.products-grid .product-card:nth-child(4n) .product-btn { border-color: rgba(0, 0, 0, 0.15); color: #1A1A1A; }
+.products-grid .product-card:nth-child(4n) .product-btn:hover { background: #1A1A1A !important; color: #FFFFFF !important; }
+
+/* Tightened Content Formats */
+.product-icon {
+  font-size: 1.3rem !important; /* Miniature icon scale */
+  margin-bottom: 8px !important;
+  display: inline-flex !important;
+}
+
+.product-card h3 {
+  font-size: 1rem !important; /* Small header text */
+  font-weight: 700 !important;
+  margin-bottom: 4px !important;
+}
+
+.product-card p {
+  font-size: 0.78rem !important; /* Dense, readable paragraphs */
+  line-height: 1.4 !important;
+  margin-bottom: 12px !important;
+}
+
+.product-features {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 14px 0 !important;
+  width: 100% !important;
+}
+
+.product-features li {
+  font-size: 0.75rem !important; /* Tiny features metadata layout */
+  padding: 2px 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+
+.product-features li svg {
+  font-size: 0.65rem !important;
+}
+
+/* Micro Capsule Action Buttons */
+.product-btn {
+  background: transparent !important;
+  padding: 6px 12px !important; /* Sleek mini badge button look */
+  border-radius: 30px !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  margin-top: auto !important; 
+  transition: all 0.2s ease !important;
+}
+
+.product-btn:hover {
+  background: #91ff00ad !important;
+  color: #0a120e !important;
+  border-color: #91ff00ad !important;
+}
+
+.product-card:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Responsive Grid Adjustments */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important; /* 2x2 grid on tablets */
+    gap: 14px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .products-grid {
+    grid-template-columns: 1fr !important; /* Stacked single items on small phones */
+    gap: 12px !important;
+  }
+}
+
+/* ==========================================================================
+   TESTIMONIALS SECTION - MASONRY LAYOUT
+   ========================================================================== */
+
+.testimonials-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+  width: 100%;
+  display: block;
+}
+
+.testimonials-section .container {
+  display: block;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Section Header Styles */
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-badge {
+  display: inline-block !important;
+  background: #1A1A1A !important;   /* Solid dark container badge */
+  color: #91ff00ad !important;         /* Pure Lime Accent text */
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: #000000 !important;        
+  margin-bottom: 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.text-lime {
+  color: #91ff00ad !important;
+}
+
+.section-subtitle {
+  color: #000000 !important;        /* Re-verified sharp black clarity alignment */
+  font-size: 1rem;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* MASONRY GRID LAYOUT */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* MASONRY CARD STYLES */
+.testimonial-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  text-align: left;
+  height: fit-content;
+  break-inside: avoid;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  border-color: #91ff00ad;
+  box-shadow: 0 20px 30px rgba(26, 79, 160, 0.08);
+}
+
+/* Quote Icon */
+.quote-icon {
+  font-size: 2rem;
+  color: #91ff00ad;
+  margin-bottom: 16px;
+  display: block;
+  opacity: 0.7;
+}
+
+/* Rating Stars */
+.testimonial-rating {
+  margin-bottom: 14px;
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  color: #ffb800;
+  font-size: 1rem;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.65;
+  margin: 0 0 20px 0;
+  font-weight: 400;
+  flex: 1;
+}
+
+/* Author Name */
+.testimonial-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #91ff00ad;
+  margin: 0 0 4px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Position/Title */
+.testimonial-position {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Google Review Tag */
+.google-review-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  width: 100%;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.google-review-tag img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.google-review-tag span {
+  color: #1a4fa0;
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+
+/* 3 Columns for Laptop */
+@media (max-width: 1200px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+/* 2 Columns for Tablet */
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .testimonial-card {
+    padding: 24px;
+  }
+}
+
+/* 1 Column for Mobile */
+@media (max-width: 550px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .testimonial-card {
+    padding: 20px;
+  }
+  
+  .testimonials-section {
+    padding: 50px 0;
+  }
+  
+  .section-header {
+    margin-bottom: 32px;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* ============================================ */
+/* CTA SECTION */
+/* ============================================ */
+
+.cta-section {
+  padding: 100px 0;
+  background-color: #1a241f; /* Matches the exact deep studio background */
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-card {
+  background: #1A1A1A !important; /* Solid premium dark wrapper layout */
+  border: 1px solid #91ff00ad !important; /* Sharp pure lime high-contrast border line */
+  border-radius: 24px; /* Synchronized card radius */
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3) !important; /* Premium deep shadow drop */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(191, 255, 0, 0.15) !important; /* Soft interactive lime glow */
+}
+
+.cta-card h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #91ff00ad !important; /* Pure Lime text highlight for immediate attention */
+  letter-spacing: -0.5px;
+}
+
+.cta-card p {
+  font-size: 1.1rem;
+  color: #f9f9f8 !important; /* Clear crisp light gray/white text for perfect readability */
+  max-width: 600px;
+  margin: 0 auto 36px auto;
+  line-height: 1.6;
+}
+
+/* Enhancing the button connection within the card context */
+.cta-card .btn-primary-lime {
+  background: #91ff00ad;
+  color: #0a120e;
+  padding: 14px 36px;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(191, 255, 0, 0.2);
+}
+
+.cta-card .btn-primary-lime:hover {
+  background: #ffffff; /* Flips cleanly on hover for premium interaction */
+  color: #1A1A1A;
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+}
+
+/* ============================================ */
+/* SCROLL INDICATOR */
+/* ============================================ */
+
+.scroll-indicator {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  cursor: pointer;
+  z-index: 1000;
+  background: rgba(13, 27, 21, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(191, 255, 0, 0.3);
+  border-radius: 30px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.scroll-indicator:hover {
+  transform: translateY(-2px);
+  background: rgba(191, 255, 0, 0.1);
+}
+
+.hidden-scroller {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+}
+
+.mouse {
+  width: 24px;
+  height: 38px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  position: relative;
+  margin: 0 auto 8px;
+}
+
+.wheel {
+  width: 3px;
+  height: 8px;
+  background: #91ff00ad;
+  border-radius: 2px;
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scrollWheel 1.5s infinite;
+}
+
+@keyframes scrollWheel {
+  0% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(15px); }
+}
+
+.arrows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.arrows span {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid rgba(255, 255, 255, 0.5);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+  transform: rotate(45deg);
+  animation: arrowBounce 1.5s infinite;
+}
+
+.arrows span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+@keyframes arrowBounce {
+  0% { opacity: 0; transform: rotate(45deg) translate(-2px, -2px); }
+  50% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(45deg) translate(2px, 2px); }
+}
+
+/* ============================================ */
+/* RESPONSIVE DESIGN */
+/* ============================================ */
+
+@media (max-width: 1100px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-title { font-size: 2.5rem; }
+  .section-title { font-size: 1.8rem; }
+  .cta-card h2 { font-size: 1.6rem; }
+  .process-grid, .products-grid, .testimonials-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .hero-section { height: auto; min-height: 600px; }
+  .hero-title { font-size: 2rem; }
+  .hero-description { font-size: 0.95rem; }
+  .hero-buttons { flex-direction: column; }
+  
+  .btn-primary-lime,
+  .btn-outline-light {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+  
+  .why-choose-us-section,
+  .services-showcase-section,
+  .core-focus-section,
+  .products-showcase-section,
+  .testimonials-section,
+  .cta-section {
+    padding: 50px 0;
+  }
+  
+  .cta-card { padding: 40px 24px; }
+  .scroll-indicator { bottom: 20px; right: 20px; }
+  .marquee-item-clean { font-size: 0.7rem; margin-right: 20px; }
+  .marquee-divider { margin-left: 20px; }
+}
+
+@media (max-width: 640px) {
+  .why-grid { grid-template-columns: 1fr; gap: 16px; }
+  .why-card-image { height: 160px; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 1.6rem; }
+  .section-title { font-size: 1.5rem; }
+  .service-card, .product-card, .testimonial-card, .why-card { padding: 20px; }
+}

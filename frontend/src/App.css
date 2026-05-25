@@ -1,0 +1,456 @@
+/* ============================================ */
+/* ROOT VARIABLES - LIGHT & DARK THEMES */
+/* ============================================ */
+
+:root {
+  /* Light Theme Colors */
+  --light-bg-primary: #FFFFFF;
+  --light-bg-secondary: #F8F9FA;
+  --light-bg-tertiary: #F0F2F5;
+  --light-text-primary: #1A1A1A;
+  --light-text-secondary: #555555;
+  --light-text-muted: #8E8E93;
+  --light-border: rgba(0, 0, 0, 0.08);
+  --light-card-bg: #FFFFFF;
+  --light-navbar-bg: rgba(255, 255, 255, 0.95);
+  --light-footer-bg: #F5F5F7;
+  --light-footer-text: #555555;
+  --light-social-bg: #E8E8ED;
+  
+  /* Dark Theme Colors (Matches your current navbar/footer) */
+  --dark-bg-primary: #0A120E;
+  --dark-bg-secondary: #0F1A15;
+  --dark-bg-tertiary: #152018;
+  --dark-text-primary: #FFFFFF;
+  --dark-text-secondary: #CCCCCC;
+  --dark-text-muted: #A3A3A3;
+  --dark-border: rgba(255, 255, 255, 0.08);
+  --dark-card-bg: #1A1A1A;
+  --dark-navbar-bg: rgba(14, 31, 25, 0.95);
+  --dark-footer-bg: #0A120E;
+  --dark-footer-text: #A3A3A3;
+  --dark-social-bg: #1A1A1A;
+  
+  /* Common Colors (Same for both themes) */
+  --accent-primary: #BFFF00;
+  --accent-hover: #A8E000;
+  --accent-dark: #8BBF00;
+  --success: #4CAF50;
+  --warning: #FF9800;
+  --error: #F44336;
+  
+  /* Default to Dark Theme (since your site uses dark theme) */
+  --bg-primary: var(--dark-bg-primary);
+  --bg-secondary: var(--dark-bg-secondary);
+  --bg-tertiary: var(--dark-bg-tertiary);
+  --text-primary: var(--dark-text-primary);
+  --text-secondary: var(--dark-text-secondary);
+  --text-muted: var(--dark-text-muted);
+  --border-color: var(--dark-border);
+  --card-bg: var(--dark-card-bg);
+  --navbar-bg: var(--dark-navbar-bg);
+  --footer-bg: var(--dark-footer-bg);
+  --footer-text: var(--dark-footer-text);
+  --social-bg: var(--dark-social-bg);
+}
+
+/* Light Theme Class */
+.light-theme {
+  --bg-primary: var(--light-bg-primary);
+  --bg-secondary: var(--light-bg-secondary);
+  --bg-tertiary: var(--light-bg-tertiary);
+  --text-primary: var(--light-text-primary);
+  --text-secondary: var(--light-text-secondary);
+  --text-muted: var(--light-text-muted);
+  --border-color: var(--light-border);
+  --card-bg: var(--light-card-bg);
+  --navbar-bg: var(--light-navbar-bg);
+  --footer-bg: var(--light-footer-bg);
+  --footer-text: var(--light-footer-text);
+  --social-bg: var(--light-social-bg);
+}
+
+/* ============================================ */
+/* GLOBAL TRANSITIONS */
+/* ============================================ */
+
+*,
+*::before,
+*::after {
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              transform 0.2s ease;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ============================================ */
+/* THEME TOGGLE BUTTON */
+/* ============================================ */
+
+.theme-toggle-btn {
+  background: var(--social-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 100px;
+  padding: 8px 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--accent-primary);
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(191, 255, 0, 0.3);
+}
+
+.theme-toggle-btn svg {
+  font-size: 1rem;
+}
+
+.theme-text {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .theme-text {
+    display: none;
+  }
+  .theme-toggle-btn {
+    padding: 8px 12px;
+  }
+}
+
+/* ============================================ */
+/* NAVBAR THEME UPDATES */
+/* ============================================ */
+
+.navbar-fixed-wrapper {
+  background-color: var(--navbar-bg) !important;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* When dropdown is open */
+.navbar-fixed-wrapper.has-open-panel {
+  background-color: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Navigation Links */
+.nav-custom-link {
+  color: var(--text-primary) !important;
+}
+
+.has-open-panel .nav-custom-link {
+  color: var(--text-secondary) !important;
+}
+
+.nav-custom-link:hover,
+.nav-custom-link.active {
+  color: var(--accent-primary) !important;
+}
+
+/* Login Link */
+.nav-login-link {
+  color: var(--text-primary);
+}
+
+.has-open-panel .nav-login-link {
+  color: var(--text-secondary);
+}
+
+.nav-login-link:hover {
+  color: var(--accent-primary);
+}
+
+/* Chevron Icon */
+.dropdown-chevron-icon {
+  color: var(--text-muted);
+}
+
+.dropdown-chevron-icon.rotated {
+  color: var(--accent-primary) !important;
+}
+
+/* ============================================ */
+/* DROPDOWN MEGA PANEL THEME */
+/* ============================================ */
+
+.mega-dropdown-panel-shelf {
+  background-color: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Category Cards */
+.category-studio-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+.category-studio-card:hover {
+  background: var(--accent-primary) !important;
+  border-color: var(--accent-primary);
+}
+
+/* Card Badges - Light theme specific */
+.light-theme .badge-technical {
+  background-color: #E3F2FD;
+  color: #0D47A1;
+}
+
+.light-theme .badge-functional {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.light-theme .badge-analytics {
+  background-color: #FFF3E0;
+  color: #E65100;
+}
+
+/* Dark theme badges */
+.badge-technical,
+.badge-functional,
+.badge-analytics,
+.badge-applications,
+.badge-ui,
+.badge-default {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+}
+
+.category-studio-card:hover .card-accent-tag {
+  background-color: #FFFFFF !important;
+  color: #1A1A1A !important;
+}
+
+/* Card Titles & Descriptions */
+.category-card-title {
+  color: var(--text-primary);
+}
+
+.category-card-desc {
+  color: var(--text-secondary);
+}
+
+.category-studio-card:hover .category-card-title,
+.category-studio-card:hover .category-card-desc {
+  color: #1A1A1A !important;
+}
+
+/* Card Tags */
+.card-tag {
+  background-color: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+.category-studio-card:hover .card-tag {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: #1A1A1A;
+}
+
+/* Card Arrow */
+.card-arrow {
+  color: var(--accent-primary);
+}
+
+.category-studio-card:hover .card-arrow {
+  color: #1A1A1A;
+}
+
+/* ============================================ */
+/* FOOTER THEME */
+/* ============================================ */
+
+.glass-footer-section {
+  background-color: var(--footer-bg) !important;
+  border-top: 1px solid var(--border-color);
+}
+
+.footer-logo {
+  color: var(--text-primary);
+}
+
+.footer-logo .logo-dot {
+  color: var(--accent-primary) !important;
+}
+
+.footer-description {
+  color: var(--footer-text) !important;
+}
+
+/* Social Circle Buttons */
+.social-circle-btn {
+  background: var(--social-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary) !important;
+}
+
+.social-circle-btn:hover {
+  background: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+  color: #0a120e !important;
+}
+
+.footer-col-header {
+  color: var(--text-primary);
+}
+
+.footer-nav-link {
+  color: var(--footer-text) !important;
+}
+
+.footer-nav-link:hover {
+  color: var(--accent-primary) !important;
+}
+
+.contact-icon {
+  color: var(--accent-primary) !important;
+}
+
+.contact-text {
+  color: var(--text-primary);
+}
+
+.footer-divider-line {
+  border-top: 1px solid var(--border-color) !important;
+}
+
+.footer-bottom-copyright {
+  color: var(--text-muted) !important;
+}
+
+.footer-bottom-tagline {
+  color: var(--accent-primary) !important;
+}
+
+/* ============================================ */
+/* BUTTONS THEME */
+/* ============================================ */
+
+.btn-neon-capsule {
+  background-color: var(--accent-primary) !important;
+  color: #000000 !important;
+}
+
+.btn-neon-capsule:hover {
+  background-color: var(--accent-hover) !important;
+  box-shadow: 0 6px 20px rgba(191, 255, 0, 0.4);
+}
+
+/* ============================================ */
+/* ADDITIONAL SECTIONS THEME */
+/* ============================================ */
+
+/* Hero Section */
+.hero-section,
+.services-section,
+.products-section,
+.careers-section,
+.contact-section {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* About Section */
+.about-section,
+.faq-section {
+  background-color: var(--bg-secondary);
+}
+
+/* Cards */
+.service-card,
+.product-card,
+.job-card,
+.faq-item {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.service-card h3,
+.product-card h3,
+.job-card h3 {
+  color: var(--text-primary);
+}
+
+.service-card p,
+.product-card p,
+.job-card p {
+  color: var(--text-secondary);
+}
+
+/* Modal */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.modal-container {
+  background: var(--card-bg);
+}
+
+.modal-header {
+  border-bottom-color: var(--border-color);
+}
+
+.modal-header h2 {
+  color: var(--text-primary);
+}
+
+/* Forms */
+input,
+textarea,
+select {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent-primary);
+  outline: none;
+}
+
+label {
+  color: var(--text-primary);
+}
+
+/* ============================================ */
+/* SCROLLBAR DARK THEME */
+/* ============================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-primary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-hover);
+}

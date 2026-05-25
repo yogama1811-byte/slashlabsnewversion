@@ -1,0 +1,141 @@
+/* Universal Typography and Background Theme */
+.admin-dashboard {
+  font-family: 'Times New Roman', Times, serif;
+
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%); 
+
+  color: #1e293b; 
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Matching layout spacing */
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+/* Card Styling: Converted to a clean, elevated light surface */
+.stat-card {
+  background: #ffffff; /* Crisp white card surface */
+  padding: 24px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  /* Clean border tint derived from your brand green */
+  border: 1px solid rgba(139, 227, 20, 0.25); 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.stat-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Slightly deeper translucent green background for icon contrast */
+  background: rgba(46, 125, 50, 0.1); 
+  color: #8dff02; /* Deeper dark green for icon readability on white surfaces */
+  font-size: 1.5rem;
+}
+
+.stat-info h3 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #0f172a; /* Deep primary color for numbers */
+  margin: 0;
+}
+
+.stat-info p {
+  color: #64748b; /* Readable gray subheadings */
+  margin: 4px 0;
+  font-size: 1.1rem;
+}
+
+.stat-change {
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.stat-change.positive {
+  color: #2e7d32; /* Rich dark green for positive percentages */
+}
+
+/* Data Sections */
+.recent-section {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(139, 227, 20, 0.2);
+  margin-bottom: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.recent-section h3 {
+  margin: 0 0 20px 0;
+  font-size: 1.6rem;
+  color: #0f172a; /* Dark section titles */
+  font-weight: 600;
+}
+
+.recent-section p {
+  color: #64748b;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Custom Table Theme */
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table thead {
+  background: #f1f5f9; /* Subtle off-white header strip */
+}
+
+.dashboard-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: bold;
+  color: #2e7d32; /* Accessible brand green table headings */
+  border-bottom: 2px solid rgba(139, 227, 20, 0.3);
+  font-size: 1.05rem;
+}
+
+.dashboard-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 1.1rem;
+}
+
+.dashboard-table tbody tr:hover {
+  background: rgba(139, 227, 20, 0.05); /* Soft interactive row tracking */
+}
+
+/* Status Element Details */
+.highlight-text {
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid rgba(46, 125, 50, 0.2);
+}
+
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
